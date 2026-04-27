@@ -1,2 +1,2 @@
-# data-eng-docker-workshop
+# data-warehouse-pipeline-kestra
 Docker Workshop Codespaces
